@@ -1,0 +1,6 @@
+{
+  "name": "Dungeon Feast - Tactical Grid RPG",
+  "description": "Tactical Grid RPG browser game refactored into a modular TypeScript and React architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
